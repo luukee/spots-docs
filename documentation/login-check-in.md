@@ -9,6 +9,12 @@ person’s login row:
 This is **not** the [Symptom Monitoring Survey](./symptom-monitoring-survey.md)
 (the longer CTCAE survey).
 
+**Open product decisions** (shared with the long survey): fill out
+[SPOTS — Long survey & Login Check-In rules](https://forms.gle/iZnXyMLLXUHf7ZQB9)
+so we can lock first-login vs later rules before changing the app.
+
+![Login Check-In](../assets/screenshots/login-check-in.png)
+
 ## How it works
 
 - **When:** Skips the **first-ever** login (fewer than two login rows for that

@@ -4,22 +4,36 @@ The long in-app survey about the **study child’s** symptoms (PRO/CTCAE items
 from REDCap enrollment). Separate from [Login Check-In](./login-check-in.md)
 (the short Home modal).
 
+**Open product decisions** (first vs second login, who sees which flow): fill out
+[SPOTS — Long survey & Login Check-In rules](https://forms.gle/iZnXyMLLXUHf7ZQB9)
+so we can lock the rules before changing the app.
+
+![Symptom Monitoring Survey question screen showing Pain frequency options](../assets/screenshots/symptom-monitoring-survey.png)
+
 ## How it works
 
-- **Who:** About the **study child**. Child signed in → can get the survey.
-  Parent with a child selected (“reporting for”) → can get it for that child.
-  Parent alone (no child selected) → skip.
-- **When:** Right after sign-in (when the survey feature is on). If due → must
-  finish the survey page before the rest of the app. If not due → Home.
-- **Due:** From the child’s REDCap survey settings (which symptoms + how often
-  in weeks). First time: never completed and enrollment allows it → due.
-  `survey_enrollment = no` skips that first survey. Later: due when last
-  completed + frequency weeks has passed (America/Chicago).
-- **Leaving mid-survey:** Answers live only in the browser until Submit.
-  Close the tab or crash → nothing saved to REDCap; survey still due next login.
-- **Submit:** Saves the survey answers, stamps `survey_last_completed` on the
+- **Who:** 
+  - About the **study child**. Child signed in → can get the survey.
+  - Parent with a child selected (“reporting for”) → can get it for that child.
+  - Parent alone (no child selected) → skip.
+- **When:** 
+  - Right after sign-in (when the survey feature is on). 
+  - If due → must finish the survey page before the rest of the app. 
+  - If not due → Home.
+- **Due:** 
+  - From the child’s REDCap survey settings (which symptoms + how often
+  in weeks). 
+  - First time: never completed and enrollment allows it → due.
+  - `survey_enrollment = no` skips that first survey. 
+  - Later: due when last completed + frequency weeks has passed (America/Chicago).
+- **Leaving mid-survey:** 
+  - Answers live only in the browser until Submit.
+  - Close the tab or crash → nothing saved to REDCap; survey still due next login.
+- **Submit:** 
+  - Saves the survey answers, stamps `survey_last_completed` on the
   child, then thank-you → Home.
-- **Login Check-In:** Separate Home modal — see [login-check-in.md](./login-check-in.md).
+- **Login Check-In:** 
+  - Separate Home modal — see [login-check-in.md](./login-check-in.md).
 
 ## REDCap cheat sheet
 
